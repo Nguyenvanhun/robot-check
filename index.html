@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xác Minh</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#0f52ba;
+    font-family:Arial,sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.box{
+    background:white;
+    width:90%;
+    max-width:450px;
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+h1{
+    font-size:36px;
+    margin-bottom:15px;
+}
+
+p{
+    font-size:24px;
+}
+
+.check{
+    margin-top:25px;
+    font-size:28px;
+    font-weight:bold;
+}
+
+input[type=checkbox]{
+    width:35px;
+    height:35px;
+}
+
+button{
+    margin-top:30px;
+    width:100%;
+    padding:20px;
+    font-size:28px;
+    font-weight:bold;
+    border:none;
+    border-radius:12px;
+    background:#1a73e8;
+    color:white;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="box">
+
+<h1>🤖 XÁC MINH</h1>
+
+<p>Vui lòng xác nhận bạn không phải robot</p>
+
+<div class="check">
+<input type="checkbox" id="robot">
+ Tôi không phải Robot
+</div>
+
+<button onclick="go()">
+TIẾP TỤC
+</button>
+
+</div>
+
+<script>
+
+function go(){
+
+if(document.getElementById('robot').checked){
+
+window.location.href='https://a3lm.glthay.top/3499598186/3499598186_index.html?rb=eBJr&tplhx=1';
+
+}else{
+
+alert('Vui lòng xác nhận trước');
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
